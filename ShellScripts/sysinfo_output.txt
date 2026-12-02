@@ -1,0 +1,16 @@
+Student: Vivek Punia
+Roll number: KRMU2668240
+Date: 2026-12-02 16:57:29 UTC
+
+CPU model: 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+Physical CPU cores: 2
+Logical CPUs: 4
+
+Memory total: 3.7Gi
+Memory used: 469Mi
+
+Top 3 processes by CPU usage:
+    PID COMMAND         %CPU
+   2088 bash            10.0
+   2089 tee             10.0
+   2085 bash             7.6

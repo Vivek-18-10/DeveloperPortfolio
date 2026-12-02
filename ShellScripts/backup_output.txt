@@ -1,0 +1,25 @@
+Test 1: successful backup of API folder
+Backup created: API_20261202_170021.tar.gz
+Backup size: 12K
+Backup folder: /home/vivek_punia/DeveloperPortfolio_Backups
+Log updated: /home/vivek_punia/DeveloperPortfolio_Backups/backup.log
+
+Archive contents:
+API/
+API/api_summary.md
+API/github_profile.json
+API/sample_posts.json
+Archive integrity check exit code: 0
+
+Backup log entry:
+2026-12-02 17:00:21 UTC | API_20261202_170021.tar.gz | 12K
+
+Test 2: missing argument is rejected
+Usage: ./ShellScripts/backup.sh <source-directory>
+Missing-argument validation exit code: 1 (expected non-zero)
+
+Test 3: nonexistent source directory is rejected
+Error: source directory does not exist: /tmp/portfolio_missing_source_1796230821
+Missing-source validation exit code: 1 (expected non-zero)
+
+Backup script checks completed successfully.
