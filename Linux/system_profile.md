@@ -9,14 +9,14 @@
 | Logical Processors | 4 |
 | RAM Total (WSL) | 3.7 GiB |
 | RAM Available (WSL) | 3.3 GiB |
-| Primary Storage | 1 TB WSL virtual disk |
+| Primary Storage | 512 GB Intel NVMe SSD |
 | Operating System | Ubuntu 26.04.1 LTS |
 | Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
 | Environment | Windows Subsystem for Linux 2 |
 
 *Note: These are the resources reported by the Ubuntu WSL2 environment.*
 
-## Number System Conversions
+## Binary Number Representation
 
 ### Decimal 75 to Binary
 
