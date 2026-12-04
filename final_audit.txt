@@ -1,0 +1,24 @@
+=== SHELL SCRIPTS ===
+ShellScripts/backup.sh
+ShellScripts/backup_output.txt
+ShellScripts/sysinfo.sh
+ShellScripts/sysinfo_output.txt
+-rwxr-xr-x 1 vivek punia 197121 1314 Dec  2 22:26 ShellScripts/backup.sh*
+-rwxr-xr-x 1 vivek punia 197121  989 Dec  2 22:27 ShellScripts/sysinfo.sh*
+=== API FILES ===
+API/api_summary.md
+API/fetch_api.py
+API/github_profile.json
+API/sample_posts.json
+=== JSON VALIDATION ===
+GitHub JSON valid
+Posts JSON valid
+=== RECENT COMMITS ===
+08b8506 fix: correct portfolio PDF filenames and remove screenshots
+04989e6 docs: add GitHub and LinkedIn profile PDFs
+eaaa83a docs: add required profile and backup screenshots
+f5b8245 feat: add LinkedIn contact link
+ea9437e test: update shell script execution outputs
+=== GIT STATUS ===
+?? LAB2/
+?? final_audit.txt
